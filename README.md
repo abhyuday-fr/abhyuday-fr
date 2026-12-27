@@ -53,7 +53,7 @@ The above and more are visible in my projects below
 ### Projects I make while I learn stuff and showcase my engineering skills with them
 * [UNIX Systems Programming](https://github.com/abhyuday-fr/UNIX-Systems-Programming):Small but effective programs I made (still making) while I learn some Advanced Unix Systems Programming
 
-* [Low level cpp projects](https://github.com/abhyuday-fr/Low-Level): Systems level programming and low-level + concurrency and parallelism based programmes. Includes a custom container runtime, IPC Lockfree Ring-Buffer, reinforcement learning model (made in C), lock-free and thread-safe data structures along with custom cpp features implementations.
+* [Low level projects](https://github.com/abhyuday-fr/Low-Level): Systems level programming and low-level + concurrency and parallelism based programmes. Includes a custom container runtime, IPC Lockfree Ring-Buffer, reinforcement learning model (made in C), lock-free and thread-safe data structures along with custom cpp features implementations.
 
 
 ---
